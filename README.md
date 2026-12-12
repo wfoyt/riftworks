@@ -25,8 +25,7 @@ tools/godot.sh --path . -e         # open in the editor
 ```
 
 `tools/godot.sh` uses `$GODOT` if set, otherwise `godot` on your `PATH`, otherwise a Steam install of
-Godot. On first run (or after a fresh clone) Godot imports the assets automatically; for a headless
-import use `tools/godot.sh --path . --headless --import`.
+Godot. After a fresh clone it runs a one-time headless asset import (a few seconds) before starting.
 
 Progress and settings save to `user://riftworks_save.cfg`.
 
