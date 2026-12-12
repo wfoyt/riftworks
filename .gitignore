@@ -1,0 +1,16 @@
+# Godot cache and imports
+.godot/
+/android/
+*.translation
+
+# Temporary window override written by tools/nofocus.sh during tests/screenshots
+/override.cfg
+
+# Exports
+/build/
+/export/
+*.pck
+*.zip
+
+# Godot editor/project noise
+*.tmp

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ctjhaecnvmlni"
+path="res://.godot/imported/rt_composite.glsl-05f2ba5a5d01bdc77160da7291374aeb.res"
+
+[deps]
+
+source_file="res://shaders/rt/rt_composite.glsl"
+dest_files=["res://.godot/imported/rt_composite.glsl-05f2ba5a5d01bdc77160da7291374aeb.res"]
+
+[params]
+
